@@ -9,8 +9,6 @@ image:
   alt: "A pattern of deep cracks across dry brown earth. Photo by Ramin Khatibi on Unsplash."
 ---
 
-*Our industry has a mature, obsessive discipline for judging whether something new is ready for the enterprise. It has almost none for judging whether the enterprise is ready for the new. This is about the half of readiness we have agreed not to look at.*
-
 There is an old shape of story that every culture tells, and it runs something like this.
 
 A farmer hears of a miraculous seed. Sow it, the traders promise, and one handful will yield ten harvests where his old seed yields one. He pays a year's savings for a fistful of it. That night he cannot sleep for dreaming: the granary he will build, the debts he will clear, the face of every neighbour who once doubted him.
