@@ -27,7 +27,7 @@ So let me ask the question our field has trained itself not to ask. When we deci
 
 ## The second variable we refuse to name
 
-Jerry Weinberg put it plainly in *The Secrets of Consulting*: no matter how it looks at first, it is always a people problem. Readiness is the cleanest illustration of that line I know. We pronounce something "not enterprise ready" as a fact about a tool, a thing made of code and architecture. Look closely and the problem has almost always moved somewhere else: into how people decide, what they protect, and what they are willing to change. The tool was never the whole of it.
+Jerry Weinberg put it plainly in *The Secrets of Consulting*: no matter how it looks at first, it is always a people problem.[^weinberg] Readiness is the cleanest illustration of that line I know. We pronounce something "not enterprise ready" as a fact about a tool, a thing made of code and architecture. Look closely and the problem has almost always moved somewhere else: into how people decide, what they protect, and what they are willing to change. The tool was never the whole of it.
 
 Which is why readiness refuses to behave like a property. Nothing is enterprise ready in the abstract, not a tool, not a method, not an idea. It is ready for a particular organisation, with a particular appetite for change, a particular operating model, a particular politics. Take the same thing, a tool, a practice, a change of direction, and move it from one organisation to the next. The verdict can flip. Ready here. Not ready there.
 
@@ -39,9 +39,9 @@ Read that again, slowly, because the rest follows from it. If the same solution 
 
 This is not a word game. Look at where new tools and ideas actually fail inside enterprises, and the binding constraint sits on the enterprise side with a consistency that should give the whole industry pause.
 
-In 2025, MIT's State of AI in Business study found that about ninety-five percent of enterprise generative AI pilots delivered no measurable return. [1] Now read the diagnosis, because it is the entire point. MIT did not blame the models. It pointed to the gap between the tools and the organisation: brittle workflows, weak integration, and a misalignment with how the business actually works day to day. [1] The failure lived in the enterprise, not the model.
+In 2025, MIT's State of AI in Business study found that about ninety-five percent of enterprise generative AI pilots delivered no measurable return.[^mit] Now read the diagnosis, because it is the entire point. MIT did not blame the models. It pointed to the gap between the tools and the organisation: brittle workflows, weak integration, and a misalignment with how the business actually works day to day. The failure lived in the enterprise, not the model.
 
-Take AI out of it and the shape survives. BCG put the failure rate of digital transformations at around seventy percent, and was blunt about why: the technology matters, but the people dimension, the operating model, the processes and the culture, is usually what decides the outcome, and organisational inertia is the real impediment. [2]
+Take AI out of it and the shape survives. BCG put the failure rate of digital transformations at around seventy percent, and was blunt about why: the technology matters, but the people dimension, the operating model, the processes and the culture, is usually what decides the outcome, and organisational inertia is the real impediment.[^bcg]
 
 Two independent bodies of work, a decade apart, one conclusion. When these efforts fail, they mostly fail on the side of the relationship our vocabulary will not name.
 
@@ -49,15 +49,15 @@ Two independent bodies of work, a decade apart, one conclusion. When these effor
 
 Here I have to be careful, because the cheap version of this argument is that enterprises are foolish. They are not. The honest and far more useful account is that capable, well-run organisations decline fitting solutions for reasons that are structural, and structure has been studied for a long time.
 
-Clayton Christensen named this decades ago and called it the innovator's dilemma. The very disciplines that make an incumbent successful, listening to today's customers, funding the highest-margin lines, make it rational to decline the innovation that will later unseat it. The firm does everything good management teaches, and still says no.
+Clayton Christensen named this decades ago and called it the innovator's dilemma.[^christensen] The very disciplines that make an incumbent successful, listening to today's customers, funding the highest-margin lines, make it rational to decline the innovation that will later unseat it. The firm does everything good management teaches, and still says no.
 
-The literature even named the missing capacity. The paper I return to most on this, Cohen and Levinthal from 1990, called it absorptive capacity: an organisation's ability to recognise the value of new knowledge, assimilate it, and put it to use. It is not evenly handed out. Two enterprises given the identical solution will absorb it differently, which is the plain reason the same thing is ready for one and not the other. Everett Rogers made the companion point about diffusion, that whether an innovation spreads is a property of the social system it lands in, as much as of the innovation itself.
+The literature even named the missing capacity. The paper I return to most on this, Cohen and Levinthal from 1990, called it absorptive capacity: an organisation's ability to recognise the value of new knowledge, assimilate it, and put it to use.[^cohenlev] It is not evenly handed out. Two enterprises given the identical solution will absorb it differently, which is the plain reason the same thing is ready for one and not the other. Everett Rogers made the companion point about diffusion, that whether an innovation spreads is a property of the social system it lands in, as much as of the innovation itself.[^rogers]
 
 ## The habitus we judge from
 
-There is a deeper reason still, and I find Bourdieu says it best. An organisation has a habitus: a set of inherited dispositions, formed by its own history, that quietly decide what it can even perceive as reasonable. How it has always decided. What it rewards. What it fears. The habitus does not argue with a new idea. It simply fails to see it as ready, because readiness is being judged by the instincts of the very world the idea threatens to replace.
+There is a deeper reason still, and I find Bourdieu says it best.[^bourdieu] An organisation has a habitus: a set of inherited dispositions, formed by its own history, that quietly decide what it can even perceive as reasonable. How it has always decided. What it rewards. What it fears. The habitus does not argue with a new idea. It simply fails to see it as ready, because readiness is being judged by the instincts of the very world the idea threatens to replace.
 
-This is the engine under the famous failures. Kodak built the first digital camera in a Kodak lab in 1975. [3] The early device was genuinely not consumer-ready, so some caution was fair. But as the technology matured, the company that owned the future of photography declined to lead it, because digital threatened the film business that paid for everything, and its own marketing resisted the camera for fear it would cannibalise film sales. [3] Nokia had the intelligence, the engineers and the capital to answer the iPhone, and did not. The INSEAD study by Quy Huy and Timo Vuori found, alongside the usual tangle of strategy and structure, that fear shut down the most basic requirement for innovation, people sharing information, though they are careful not to claim fear was the only cause. [4]
+This is the engine under the famous failures. Kodak built the first digital camera in a Kodak lab in 1975.[^kodak] The early device was genuinely not consumer-ready, so some caution was fair. But as the technology matured, the company that owned the future of photography declined to lead it, because digital threatened the film business that paid for everything, and its own marketing resisted the camera for fear it would cannibalise film sales. Nokia had the intelligence, the engineers and the capital to answer the iPhone, and did not. The INSEAD study by Quy Huy and Timo Vuori found, alongside the usual tangle of strategy and structure, that fear shut down the most basic requirement for innovation, people sharing information, though they are careful not to claim fear was the only cause.[^nokia]
 
 This is the ground none of them ever thought to break. They judged the seed by the instincts of the field.
 
@@ -79,7 +79,7 @@ The argument is not that the enterprise is always the problem. It is that our in
 
 There is a particular shape the one-sided verdict takes, and it is the most reasonable-sounding of them all. It is softer than "not ready". It is "this is too complex, too technical, just make it simpler".
 
-Sometimes that is the fairest criticism there is. I keep returning to an old essay of Fred Brooks', *No Silver Bullet*, from 1986, and one distinction in it has never left me. He split the difficulty in our work into two kinds: the essential, which belongs to the problem itself, and the accidental, which we pile on through clumsy tools and poor representation. [10] Accidental difficulty is the builder's debt, and it should be paid in full. If a capable thing is hard to adopt for reasons that have nothing to do with its power, that is a design failure, and no amount of lecturing the user excuses it. I hold my own work to that line.
+Sometimes that is the fairest criticism there is. I keep returning to an old essay of Fred Brooks', *No Silver Bullet*, from 1986, and one distinction in it has never left me. He split the difficulty in our work into two kinds: the essential, which belongs to the problem itself, and the accidental, which we pile on through clumsy tools and poor representation.[^brooks] Accidental difficulty is the builder's debt, and it should be paid in full. If a capable thing is hard to adopt for reasons that have nothing to do with its power, that is a design failure, and no amount of lecturing the user excuses it. I hold my own work to that line.
 
 Essential difficulty is another matter. Real capability asks something of the person who wields it. A powerful instrument expects a prepared hand. When we answer that expectation with "make it simpler", we are sometimes asking the builder to remove accidental friction, which is right, and sometimes asking them to strip the capability down to what an unprepared user can reach without changing, which is not. The second is the field refusing to be broken, dressed as a usability requirement.
 
@@ -91,7 +91,7 @@ So the balance is not hard to state, only hard to hold. Builders owe you the rem
 
 ## What quality consciousness sees here
 
-In [QCSD](/assets/docs/Quality-Conscious-Software-Delivery-Lalitkumar-Bhamare.pdf), quality is carried by three notions that have to hold together: the Product, the Project and the People. Hold "enterprise ready" up to that light and the gap is obvious.
+In [QCSD](/assets/docs/Quality-Conscious-Software-Delivery-Lalitkumar-Bhamare.pdf)[^qcsd], quality is carried by three notions that have to hold together: the Product, the Project and the People. Hold "enterprise ready" up to that light and the gap is obvious.
 
 Read honestly, the phrase almost always means Product-ready. Does the tool meet the bar. But adoption does not live in the Product notion. It lives in the Project, how the work is governed and decided, and in the People, whether the humans actually want the change they keep asking for. The MIT pilots did not die on Product. The technology worked. They died on Project and People. Kodak and Nokia did not lack Product. They lacked the Project and People readiness to use what they already held in their hands.
 
@@ -141,15 +141,16 @@ Let's talk.
 
 ## References and credits
 
-1. MIT Project NANDA, *The GenAI Divide: State of AI in Business* (2025). Coverage: [Computing](https://www.computing.co.uk/news/2025/ai/mit-report-95pc-corporate-generative-ai-pilots-fail), "MIT report: 95% of corporate generative AI pilots fail to deliver returns."
-2. BCG, [*If Failure Is Not an Option, Why Is Success So Rare?*](https://www.bcg.com/en-us/publications/2020/increasing-odds-of-success-in-digital-transformation), 2020.
-3. Steven Sasson and the 1975 Kodak digital camera. IEEE Spectrum, [*Digital Photography: The Power of Pixels*](https://spectrum.ieee.org/digital-photography-the-power-of-pixels).
-4. Quy Huy and Timo Vuori, [*Who Killed Nokia? Nokia Did*](https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did), INSEAD Knowledge, 2015.
-5. Clayton M. Christensen, *The Innovator's Dilemma*, 1997.
-6. Wesley M. Cohen and Daniel A. Levinthal, *Absorptive Capacity: A New Perspective on Learning and Innovation*, Administrative Science Quarterly, 1990.
-7. Everett M. Rogers, *Diffusion of Innovations*, 1962.
-8. Pierre Bourdieu, *Outline of a Theory of Practice*, 1977, on habitus.
-9. Gerald M. Weinberg, *The Secrets of Consulting*, 1985.
-10. Frederick P. Brooks Jr., *No Silver Bullet: Essence and Accidents of Software Engineering*, 1986.
-11. Lalitkumar Bhamare, [*Quality Conscious Software Delivery*](/assets/docs/Quality-Conscious-Software-Delivery-Lalitkumar-Bhamare.pdf), EuroSTAR Best Paper Award, 2022.
-12. Cover and figures: original illustrations by the author.
+*Cover and figures: original illustrations by the author.*
+
+[^weinberg]: Gerald M. Weinberg, *The Secrets of Consulting*, 1985.
+[^mit]: MIT Project NANDA, *The GenAI Divide: State of AI in Business*, 2025. Coverage: [Computing](https://www.computing.co.uk/news/2025/ai/mit-report-95pc-corporate-generative-ai-pilots-fail), "MIT report: 95% of corporate generative AI pilots fail to deliver returns."
+[^bcg]: BCG, [*If Failure Is Not an Option, Why Is Success So Rare?*](https://www.bcg.com/en-us/publications/2020/increasing-odds-of-success-in-digital-transformation), 2020.
+[^christensen]: Clayton M. Christensen, *The Innovator's Dilemma*, 1997.
+[^cohenlev]: Wesley M. Cohen and Daniel A. Levinthal, *Absorptive Capacity: A New Perspective on Learning and Innovation*, Administrative Science Quarterly, 1990.
+[^rogers]: Everett M. Rogers, *Diffusion of Innovations*, 1962.
+[^bourdieu]: Pierre Bourdieu, *Outline of a Theory of Practice*, 1977, on habitus.
+[^kodak]: Steven Sasson and the 1975 Kodak digital camera. IEEE Spectrum, [*Digital Photography: The Power of Pixels*](https://spectrum.ieee.org/digital-photography-the-power-of-pixels).
+[^nokia]: Quy Huy and Timo Vuori, [*Who Killed Nokia? Nokia Did*](https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did), INSEAD Knowledge, 2015.
+[^brooks]: Frederick P. Brooks Jr., *No Silver Bullet: Essence and Accidents of Software Engineering*, 1986.
+[^qcsd]: Lalitkumar Bhamare, [*Quality Conscious Software Delivery*](/assets/docs/Quality-Conscious-Software-Delivery-Lalitkumar-Bhamare.pdf), EuroSTAR Best Paper Award, 2022.
