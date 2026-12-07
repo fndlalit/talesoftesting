@@ -143,14 +143,14 @@ Let's talk.
 
 *Cover and figures: original illustrations by the author.*
 
-[^weinberg]: Gerald M. Weinberg, *The Secrets of Consulting*, 1985.
+[^weinberg]: Gerald M. Weinberg, *The Secrets of Consulting*, Dorset House, 1985. The "second law of consulting".
 [^mit]: MIT Project NANDA, *The GenAI Divide: State of AI in Business*, 2025. Coverage: [Computing](https://www.computing.co.uk/news/2025/ai/mit-report-95pc-corporate-generative-ai-pilots-fail), "MIT report: 95% of corporate generative AI pilots fail to deliver returns."
 [^bcg]: BCG, [*If Failure Is Not an Option, Why Is Success So Rare?*](https://www.bcg.com/en-us/publications/2020/increasing-odds-of-success-in-digital-transformation), 2020.
-[^christensen]: Clayton M. Christensen, *The Innovator's Dilemma*, 1997.
-[^cohenlev]: Wesley M. Cohen and Daniel A. Levinthal, *Absorptive Capacity: A New Perspective on Learning and Innovation*, Administrative Science Quarterly, 1990.
-[^rogers]: Everett M. Rogers, *Diffusion of Innovations*, 1962.
-[^bourdieu]: Pierre Bourdieu, *Outline of a Theory of Practice*, 1977, on habitus.
+[^christensen]: Clayton M. Christensen, *The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail*, Harvard Business School Press, 1997.
+[^cohenlev]: Wesley M. Cohen and Daniel A. Levinthal, [*Absorptive Capacity: A New Perspective on Learning and Innovation*](https://www.jstor.org/stable/2393553), Administrative Science Quarterly, 35(1), 1990, pp. 128-152.
+[^rogers]: Everett M. Rogers, *Diffusion of Innovations*, Free Press, first edition 1962.
+[^bourdieu]: Pierre Bourdieu, [*Outline of a Theory of Practice*](https://www.cambridge.org/core/books/outline-of-a-theory-of-practice/193A11572779B478F5BAA3E3028827D8), Cambridge University Press, 1977. The concept of habitus.
 [^kodak]: Steven Sasson and the 1975 Kodak digital camera. IEEE Spectrum, [*Digital Photography: The Power of Pixels*](https://spectrum.ieee.org/digital-photography-the-power-of-pixels).
 [^nokia]: Quy Huy and Timo Vuori, [*Who Killed Nokia? Nokia Did*](https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did), INSEAD Knowledge, 2015.
-[^brooks]: Frederick P. Brooks Jr., *No Silver Bullet: Essence and Accidents of Software Engineering*, 1986.
+[^brooks]: Frederick P. Brooks Jr., *No Silver Bullet: Essence and Accidents of Software Engineering*, 1986 (IFIP proceedings); reprinted in IEEE Computer, April 1987.
 [^qcsd]: Lalitkumar Bhamare, [*Quality Conscious Software Delivery*](/assets/docs/Quality-Conscious-Software-Delivery-Lalitkumar-Bhamare.pdf), EuroSTAR Best Paper Award, 2022.
