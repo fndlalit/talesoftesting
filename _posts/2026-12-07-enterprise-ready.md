@@ -6,7 +6,7 @@ tags: [enterprise-readiness, change-management, ai-adoption, transformation, qcs
 description: "Our industry has a mature, obsessive discipline for judging whether something new is ready for the enterprise. It has almost none for judging whether the enterprise is ready for the new. This is about the half of readiness we have agreed not to look at."
 image:
   path: /assets/img/posts/enterprise-ready/cover.jpg
-  alt: "A pattern of deep cracks across dry brown earth. Photo by Ramin Khatibi on Unsplash."
+  alt: "A cartoon illustration of a farmer scattering golden seed across a freshly ploughed field, with green shoots coming up and the sun rising."
 ---
 
 There is an old shape of story that every culture tells, and it runs something like this.
@@ -19,7 +19,7 @@ Almost nothing comes up.
 
 So he walks back to the market, furious, and demands his money. "Your seed is a fraud," he says. "It was not ready for my field."
 
-The seed was ready. The field was not.
+> The seed was ready. The field was not.
 
 We tell that story about a foolish farmer and allow ourselves a small smile. Then our industry spends its days doing the same thing, with a straight face and a respectable vocabulary for it. We have built elaborate methods to inspect the seed. We have built almost nothing to inspect the field. And when the harvest fails, we reach, every time, for a phrase that points in a single direction. Not ready. The tool. The idea. The practice. The person who brought it. Never the ground it was offered to.
 
@@ -71,7 +71,9 @@ Sometimes the seed really is bad, and no ground on earth will save it. A readine
 
 So let me hold it open honestly. Some readiness concerns are entirely real. Security posture. Data governance. Regulatory load. Auditability. How a system behaves at genuine scale and under genuine failure. These are not culture in disguise. They are the legitimate bar an enterprise is right to hold, and a tool that cannot clear them is simply not ready. I build these systems for a living, so I see both kinds of failure up close: the real gap in the tool, and the real gap in the ground.
 
-The argument is not that the enterprise is always the problem. It is that our industry assesses one of those gaps to three decimal places and the other with a shrug. We interrogate the seed. We wave the field through.
+The argument is not that the enterprise is always the problem. It is that our industry assesses one of those gaps to three decimal places and the other with a shrug.
+
+> We interrogate the seed. We wave the field through.
 
 ## The two kinds of hard
 
@@ -97,7 +99,9 @@ So "enterprise ready," read through quality consciousness, is a question about t
 
 ## Assessing the enterprise with the same rigour we demand
 
-So here is the beginning of the discipline we never built. Break the field before you blame the seed.
+So here is the beginning of the discipline we never built.
+
+> Break the field before you blame the seed.
 
 I spend most of my working life arguing that the testability of software can be assessed on purpose, with heuristics and guidewords, instead of being left to luck. The same move is available for the other side of the readiness relationship. If an organisation can grade a tool's readiness, its own readiness can be graded too, and with the same seriousness.
 
@@ -148,4 +152,4 @@ Let's talk.
 9. Gerald M. Weinberg, *The Secrets of Consulting*, 1985.
 10. Frederick P. Brooks Jr., *No Silver Bullet: Essence and Accidents of Software Engineering*, 1986.
 11. Lalitkumar Bhamare, [*Quality Conscious Software Delivery*](/assets/docs/Quality-Conscious-Software-Delivery-Lalitkumar-Bhamare.pdf), EuroSTAR Best Paper Award, 2022.
-12. Cover photo by [Ramin Khatibi](https://unsplash.com/@raminix) on [Unsplash](https://unsplash.com/photos/cracked-dry-earth-pattern-OG8L9s1bYKc). Figures by the author.
+12. Cover and figures: original illustrations by the author.
