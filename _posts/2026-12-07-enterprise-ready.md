@@ -92,7 +92,11 @@ Essential difficulty is another matter. Real capability asks something of the pe
 
 ![Figure: the two kinds of hard. Accidental difficulty is the builder's debt, to be cleared; essential difficulty is the demand real capability makes, to be risen to.](/assets/img/posts/enterprise-ready/fig1-two-kinds-of-hard.png)
 
-This is where enablement earns its place. Readiness is not only something you assess. It is something you build. The honest response to essential difficulty is not to dim the thing until anyone can use it untouched. It is to raise people to it, on purpose, with the foundational skills its power asks for. We do not serve people by sparing them the work of getting better. We serve them by making the work worth doing, and then helping them do it.
+This is where enablement earns its place.
+
+<figure class="pullquote"><span class="pq-mark">&ldquo;</span><p class="pq-line">Readiness is not only something you assess. It is something you build.</p><hr class="pq-rule"></figure>
+
+The honest response to essential difficulty is not to dim the thing until anyone can use it untouched. It is to raise people to it, on purpose, with the foundational skills its power asks for. We do not serve people by sparing them the work of getting better. We serve them by making the work worth doing, and then helping them do it.
 
 So the balance is not hard to state, only hard to hold. Builders owe you the removal of every accidental difficulty, relentlessly. Adopters owe a genuinely new capability the preparation it honestly demands. And we must not dim a bright thing because some have not yet prepared their eyes to face its light. The whole task is to tell the two kinds of hard apart, which is, once again, the discipline we never built.
 
