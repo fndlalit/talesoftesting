@@ -19,7 +19,14 @@ Almost nothing comes up.
 
 So he walks back to the market, furious, and demands his money. "Your seed is a fraud," he says. "It was not ready for my field."
 
-> The seed was ready. The field was not.
+<style>
+.pullquote{margin:2.8rem auto;max-width:34rem;text-align:center;padding:0 1rem}
+.pullquote .pq-mark{display:block;font-family:Georgia,'Times New Roman',serif;font-size:3rem;line-height:.6;color:#c8791e;height:1.3rem}
+.pullquote .pq-line{font-family:Georgia,'Source Serif 4',serif;font-size:1.75rem;line-height:1.35;font-weight:600;font-style:italic;color:var(--heading-color,#1a1a1a);margin:0}
+.pullquote .pq-rule{width:56px;height:3px;background:#c8791e;border:0;margin:1.1rem auto 0;border-radius:2px}
+@media (max-width:600px){.pullquote .pq-line{font-size:1.35rem}}
+</style>
+<figure class="pullquote"><span class="pq-mark">&ldquo;</span><p class="pq-line">The seed was ready. The field was not.</p><hr class="pq-rule"></figure>
 
 We tell that story about a foolish farmer and allow ourselves a small smile. Then our industry spends its days doing the same thing, with a straight face and a respectable vocabulary for it. We have built elaborate methods to inspect the seed. We have built almost nothing to inspect the field. And when the harvest fails, we reach, every time, for a phrase that points in a single direction. Not ready. The tool. The idea. The practice. The person who brought it. Never the ground it was offered to.
 
@@ -73,7 +80,7 @@ So let me hold it open honestly. Some readiness concerns are entirely real. Secu
 
 The argument is not that the enterprise is always the problem. It is that our industry assesses one of those gaps to three decimal places and the other with a shrug.
 
-> We interrogate the seed. We wave the field through.
+<figure class="pullquote"><span class="pq-mark">&ldquo;</span><p class="pq-line">We interrogate the seed. We wave the field through.</p><hr class="pq-rule"></figure>
 
 ## The two kinds of hard
 
@@ -101,7 +108,7 @@ So "enterprise ready," read through quality consciousness, is a question about t
 
 So here is the beginning of the discipline we never built.
 
-> Break the field before you blame the seed.
+<figure class="pullquote"><span class="pq-mark">&ldquo;</span><p class="pq-line">Break the field before you blame the seed.</p><hr class="pq-rule"></figure>
 
 I spend most of my working life arguing that the testability of software can be assessed on purpose, with heuristics and guidewords, instead of being left to luck. The same move is available for the other side of the readiness relationship. If an organisation can grade a tool's readiness, its own readiness can be graded too, and with the same seriousness.
 
