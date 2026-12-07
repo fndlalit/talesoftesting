@@ -1,8 +1,8 @@
 ---
 title: "Enterprise ready (?) - essential difficulty, and the ground we refuse to break"
 date: 2026-12-07 22:20:00 +0100
-categories: [Leadership, Quality Engineering]
-tags: [enterprise-readiness, change-management, ai-adoption, transformation, qcsd, leadership]
+categories: [Leadership]
+tags: [enterprise-readiness, change-management, ai-adoption, transformation, innovation-adoption, leadership]
 description: "Our industry has a mature, obsessive discipline for judging whether something new is ready for the enterprise. It has almost none for judging whether the enterprise is ready for the new. This is about the half of readiness we have agreed not to look at."
 image:
   path: /assets/img/posts/enterprise-ready/cover.jpg
